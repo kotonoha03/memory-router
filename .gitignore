@@ -1,0 +1,13 @@
+.env
+*.env
+config.json
+*.bak
+*.bak-*
+__pycache__/
+*.pyc
+ledger.jsonl
+state/
+*.zip
+thumbnail*.json
+backup-*/
+*-candidate/
