@@ -121,8 +121,8 @@ https://kotonoha03.booth.pm/
 
 Code: MIT License (see `LICENSE`).
 Documentation: CC BY 4.0.
-Both are drafts until the repository goes public; the final license
-texts are confirmed at publication.
+The personas, characters, and the Kotonoha-sou brand are not covered
+by these licenses.
 
 ## About
 
